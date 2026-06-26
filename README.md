@@ -58,6 +58,6 @@ created
 Companies Collection (companies)
 Fields:
 
-name → Text (required)
-address → Text (optional)
-created → Auto-generated (created timestamp)
+name 
+address 
+created 
