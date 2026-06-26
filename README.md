@@ -6,6 +6,7 @@ This project was developed during an internship at **Teltonika Academy**. It is 
 - Frontend: Vue 3
 - Backend / BaaS: PocketBase
 - Language: Typescript / Vue
+- Tests: Vitest
 
 ## Features
 - Create new contacts, companies
