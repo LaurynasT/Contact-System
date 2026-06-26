@@ -20,7 +20,7 @@ This project was developed during an internship at **Teltonika Academy**. It is 
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/your-username/contact-system.git
+git clone https://github.com/LaurynasT/Contact-System.git
 cd contact-system
 ```
 ### 2. Install dependencies
